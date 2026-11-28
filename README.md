@@ -220,7 +220,7 @@ After changing roles in `src/lib/roles-core.ts`, run `npm run gen:policies` to r
 
 ## Team and history
 
-Class project by **Sovandarapor Kong** and **Yean**, with BRM Agro (Kampong Thom, Cambodia) as the partner mill.
+Class project by **Yean**, with BRM Agro (Kampong Thom, Cambodia) as the partner mill.
 
 Field Watch started as BRM Agro's internal tool. It was developed from April to September 2026 in a private repository (245 commits), starting from a [Lovable](https://lovable.dev) scaffold, which is where the `@lovable.dev/*` build packages come from. This repository is a clean snapshot of that code with secrets, internal notes and real farmer data removed.
 
